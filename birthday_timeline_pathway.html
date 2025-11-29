@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Birthday Timeline Pathway</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f8ff;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #444;
+      margin-bottom: 40px;
+    }
+
+    .timeline {
+      position: relative;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .timeline::after {
+      content: "";
+      position: absolute;
+      width: 4px;
+      background: #6c63ff;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      margin-left: -2px;
+      border-radius: 10px;
+    }
+
+    .container {
+      padding: 20px 40px;
+      position: relative;
+      width: 50%;
+    }
+
+    .left {
+      left: 0;
+    }
+
+    .right {
+      left: 50%;
+    }
+
+    .content {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .circle {
+      width: 20px;
+      height: 20px;
+      background: #6c63ff;
+      border-radius: 50%;
+      position: absolute;
+      top: 20px;
+      right: -10px;
+    }
+
+    .right .circle {
+      left: -10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎉 Ashim's Birthday Timeline Pathway 🎉</h1>
+
+  <div class="timeline">
+    <div class="container left">
+      <div class="content">
+        <div class="circle"></div>
+        <h2>Event 1</h2>
+        <p>Description here...</p>
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <div class="circle"></div>
+        <h2>Event 2</h2>
+        <p>Description here...</p>
+      </div>
+    </div>
+
+    <div class="container left">
+      <div class="content">
+        <div class="circle"></div>
+        <h2>Event 3</h2>
+        <p>Description here...</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
